@@ -1,0 +1,77 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 6,
+            "passed": 5,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1782182087.2616756,
+            "stop": 1782182087.3054268
+        },
+        "tests": [
+            {
+                "name": "test_output.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0006175899998197565,
+                "start": 1782182087.272247,
+                "stop": 1782182087.273876,
+                "retries": 0,
+                "file_path": "test_output.py"
+            },
+            {
+                "name": "test_output.py::test_report_is_valid_json",
+                "status": "passed",
+                "duration": 0.0005818389995511097,
+                "start": 1782182087.274101,
+                "stop": 1782182087.2753997,
+                "retries": 0,
+                "file_path": "test_output.py"
+            },
+            {
+                "name": "test_output.py::test_report_has_exact_keys",
+                "status": "passed",
+                "duration": 0.000509828000303969,
+                "start": 1782182087.275602,
+                "stop": 1782182087.2767074,
+                "retries": 0,
+                "file_path": "test_output.py"
+            },
+            {
+                "name": "test_output.py::test_total_requests_is_correct",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0012287849999665923,
+                "start": 1782182087.2769437,
+                "stop": 1782182087.300888,
+                "retries": 0,
+                "file_path": "test_output.py",
+                "trace": "def test_total_requests_is_correct():\n        # Success criterion 4: total_requests equals total log entries.\n        report = load_report()\n>       assert report[\"total_requests\"] == 6\nE       assert 999 == 6\n\ntests/test_output.py:31: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_output.py::test_unique_ips_is_correct",
+                "status": "passed",
+                "duration": 0.0007789949991092726,
+                "start": 1782182087.301206,
+                "stop": 1782182087.3030853,
+                "retries": 0,
+                "file_path": "test_output.py"
+            },
+            {
+                "name": "test_output.py::test_top_path_is_correct",
+                "status": "passed",
+                "duration": 0.0005989730002511351,
+                "start": 1782182087.303392,
+                "stop": 1782182087.304737,
+                "retries": 0,
+                "file_path": "test_output.py"
+            }
+        ]
+    }
+}

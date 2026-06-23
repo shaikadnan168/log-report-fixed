@@ -1,0 +1,15 @@
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 5 packages in 46ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+collected 2 items
+
+tests/test_output.py ..                                                  [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_output.py::test_report_exists
+PASSED tests/test_output.py::test_report_nonempty
+============================== 2 passed in 0.02s ===============================

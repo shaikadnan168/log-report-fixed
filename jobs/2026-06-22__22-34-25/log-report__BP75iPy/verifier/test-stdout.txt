@@ -1,0 +1,17 @@
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 6 packages in 51ms
+...F..                                                                   [100%]
+=================================== FAILURES ===================================
+________________________ test_total_requests_is_correct ________________________
+
+    def test_total_requests_is_correct():
+        # Success criterion 4: total_requests equals total log entries.
+        report = load_report()
+>       assert report["total_requests"] == 6
+E       assert 999 == 6
+
+tests/test_output.py:31: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_output.py::test_total_requests_is_correct - assert 999 == 6
+1 failed, 5 passed in 0.05s

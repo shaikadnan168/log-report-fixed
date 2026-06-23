@@ -1,0 +1,27 @@
+Skipping image OS validation for hb__log-report: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 721, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 706, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 56, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 419, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__ygssptd --project-directory C:\Users\shaik\Downloads\fix-task-broken (1)\log-report\environment -f C:\Users\shaik\AppData\Local\Temp\tmpqte1w7wu\log-report__YgSSptd-docker-compose-resources.json -f C:\Users\shaik\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\shaik\AppData\Local\Temp\tmp7px4k5jq\docker-compose-mounts.json cp main:/app/report.json jobs\2026-06-22__22-02-27\log-report__YgSSptd\artifacts\app\report.json. Return code: 1. Stdout:  log-report__ygssptd-main-1 Copying log-report__ygssptd-main-1:/app/report.json to jobs\2026-06-22__22-02-27\log-report__YgSSptd\artifacts\app\report.json
+Error response from daemon: Could not find the file /app/report.json in container 4ab59ab89ea9a445933184e1cec66efac1a7daa9ee371cfcd37b772f14f52422
+. Stderr: None. 
+Skipping image OS validation for hb__log-report: docker inspect returned 1
+Trial log-report__YgSSptd failed: No reward file found at jobs\2026-06-22__22-02-27\log-report__YgSSptd\verifier\reward.txt or jobs\2026-06-22__22-02-27\log-report__YgSSptd\verifier\reward.json
+Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
+Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
